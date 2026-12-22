@@ -1,0 +1,15 @@
+node_modules/
+desktop/release*/
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+planner.json
+.env*
+*.p12
+*.pem
+*.key
+*.pfx
+*.zip
+*.dmg
+*.exe
